@@ -1,6 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFrameworks>net8.0;net48</TargetFrameworks>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
     <TargetExt>.gha</TargetExt>
     <OutputType>Library</OutputType>
     <Title>VectorizeGh</Title>
@@ -8,7 +9,7 @@
     <Copyright>Copyright © 2020-2026, Robert McNeel &amp; Associates</Copyright>
     <Product>Vectorize</Product>
     <Description>Vectorize plug-in for Grasshopper®</Description>
-    <Version>9.0.26300.9401</Version>
+    <Version>9.1.26315.13001</Version>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
     <OutputPath>..\bin\Debug\</OutputPath>
@@ -23,7 +24,7 @@
     <ProjectReference Include="..\VectorizeCommon\VectorizeCommon.csproj" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Grasshopper" Version="9.0.26300.9401" IncludeAssets="compile;build" />
+    <PackageReference Include="Grasshopper" Version="9.1.26315.13001" IncludeAssets="compile;build" />
     <PackageReference Include="System.Resources.Extensions" Version="10.0.14" />
   </ItemGroup>
 	<PropertyGroup>
